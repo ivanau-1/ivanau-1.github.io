@@ -3,6 +3,66 @@ permalink: /about/
 title: "About"
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+## About Me
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+Hello! My name is Au Ho Lam.
+
+I am a Bachelor of Business Administration (Accounting and Finance) student at The University of Hong Kong with interests in auditing, taxation, financial reporting and data analytics.
+
+## Education
+
+### The University of Hong Kong
+
+Bachelor of Business Administration in Accounting and Finance
+
+Expected Graduation: July 2027
+
+## Work Experience
+
+### Inland Revenue Department (IRD)
+
+Intern | June 2026 – August 2026
+
+- Processed and reviewed individual tax returns.
+- Updated taxpayer records and correspondence information.
+- Assisted with Property Tax Compliance Check reviews.
+
+### Cheng & Cheng Limited
+
+Audit Intern | June 2025 – July 2025
+
+- Performed audit vouching procedures.
+- Examined accounting records and supporting documents.
+- Prepared audit working papers and schedules.
+
+### Pacific Basin Shipping (HK) Ltd
+
+Finance and Governance Intern | June 2024 – July 2024
+
+- Assisted accounting and reporting functions.
+- Maintained financial documentation.
+- Supported electronic tax filing processes.
+
+## Skills
+
+- Accounting
+- Auditing
+- Taxation
+- Financial Reporting
+- Microsoft Excel
+- Data Analytics
+- E-Tax
+- iXBRL
+
+## Languages
+
+- English
+- Cantonese
+- Mandarin
+
+## Activities and Achievements
+
+- External Secretary, The Animation and Comics Association, HKU
+- HKFBS (Sponsored by PwC) ESG Challenge 2024 Finalist
+- AIA Success Next District Entrepreneurship Program 2023 First Runner-up
+- Guangdong-Hong Kong-Macao-Taiwan Youth Innovation and Entrepreneurship Competition 2023 Bronze Award
